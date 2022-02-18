@@ -1,2 +1,3 @@
-Welcome to the tictactoe wiki!
-![](https://drive.google.com/file/d/173cVkSMXvR5SUJCbIDk6N3XzqeuARrrh/view?usp=sharing)
+# Welcome to the tictactoe wiki!
+### GUI of the TicTacToe Game
+![](https://i.imgur.com/3rxS7Ns.png)
